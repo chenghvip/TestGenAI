@@ -1,0 +1,66 @@
+:root {
+  --tg-primary: #409eff;
+  --tg-success: #67c23a;
+  --tg-warning: #e6a23c;
+  --tg-danger: #f56c6c;
+  --tg-text: #1f2329;
+  --tg-text-secondary: #646a73;
+  --tg-bg: #f5f7fa;
+  --tg-bg-card: #ffffff;
+  --tg-border: #e5e6eb;
+  --tg-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--tg-bg);
+  color: var(--tg-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--tg-primary); text-decoration: none; }
+
+/* ---------- 通用类 ---------- */
+.page { padding: 24px; max-width: 1600px; margin: 0 auto; }
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.page-title { font-size: 20px; font-weight: 600; margin: 0; }
+.page-subtitle { color: var(--tg-text-secondary); font-size: 13px; margin-top: 4px; }
+
+.card {
+  background: var(--tg-bg-card);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: var(--tg-shadow);
+}
+
+.muted { color: var(--tg-text-secondary); font-size: 13px; }
+.flex { display: flex; }
+.flex-1 { flex: 1; min-width: 0; }
+.gap-8 { gap: 8px; } .gap-12 { gap: 12px; } .gap-16 { gap: 16px; }
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #c0c4cc; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #909399; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- Markdown 渲染区域 ---------- */
+.markdown-body { line-height: 1.7; font-size: 14px; color: var(--tg-text); }
+.markdown-body p { margin: 6px 0; }
+.markdown-body h1, .markdown-body h2, .markdown-body h3 { margin: 12px 0 8px; font-weight: 600; }
+.markdown-body h1 { font-size: 20px; }
+.markdown-body h2 { font-size: 17px; }
+.markdown-body h3 { font-size: 15px; }
+.markdown-body code { background: #f0f2f5; padding: 1px 6px; border-radius: 3px; font-size: 13px; }
+.markdown-body pre { background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 6px; overflow: auto; }
+.markdown-body pre code { background: transparent; padding: 0; color: inherit; }
+.markdown-body ul, .markdown-body ol { padding-left: 24px; }
+.markdown-body blockquote {
+  border-left: 3px solid var(--tg-primary);
+  background: #ecf5ff;
+  padding: 6px 12px;
+  margin: 6px 0;
+  color: var(--tg-text-secondary);
+}

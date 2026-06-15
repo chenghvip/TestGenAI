@@ -1,0 +1,71 @@
+# ===== 环境变量（含真实密钥）=====
+# 必须忽略：.env（带真实 key）
+# 必须保留：.env.example（团队模板）
+.env
+.env.*
+!.env.example
+
+# ===== Python 后端 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ===== Node 前端 =====
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# ===== 数据库与本地数据 =====
+backend/testgenai.db
+backend/testgenai.db-journal
+backend/data/uploads/
+backend/data/chroma/
+backend/data/milvus/
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 测试产物 =====
+.coverage
+htmlcov/
+coverage/
+.tox/
+.nox/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== OS / 临时 =====
+~$*
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# ===== 工具本地缓存 =====
+.playwright-mcp/
+.playwright/
+.pytest_mcp_cache/
+
+# ===== 上传/下载缓存 =====
+backend/.cache/
+backend/tmp/
